@@ -105,6 +105,7 @@ function App() {
         <div className="heading-row">
           <div>
             <h1>精霊コレクション</h1>
+            <p className="season-name">Fortnite Infinity シーズン1</p>
             <p>画像を選んで収集状況を記録できます。記録はこのブラウザに保存されます。</p>
           </div>
           <div className="completion" aria-live="polite">

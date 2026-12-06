@@ -117,6 +117,11 @@ h1 {
   font-size: 13px;
   line-height: 1.6;
 }
+.heading-row .season-name {
+  color: #f3f4f5;
+  font-size: 15px;
+  font-weight: 700;
+}
 .completion {
   padding-bottom: 3px;
   color: #a8dfb5;
